@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verdant — Plant Care Tracker</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><div class="brand">🌿 Verdant</div><p>Know exactly which plant needs water today.</p></header>
+<main>
+<section class="stats" id="stats"></section>
+<section class="toolbar">
+<input id="search" type="search" placeholder="Search plants…" aria-label="Search plants">
+<select id="filter" aria-label="Filter by light"><option value="all">All light levels</option><option>Bright</option><option>Medium</option><option>Low</option></select>
+<button id="toggleForm">+ Add plant</button>
+</section>
+<form id="addForm" hidden>
+<input name="name" required placeholder="Plant name"><input name="species" placeholder="Species">
+<select name="light"><option>Bright</option><option>Medium</option><option>Low</option></select>
+<label>Water every <input name="interval" type="number" min="1" max="60" value="7" required> days</label>
+<button type="submit">Save plant</button>
+</form>
+<section id="grid" class="grid"></section>
+<p id="empty" hidden>No plants match your search.</p>
+</main>
+<footer>Demo project — data is stored only in your browser (localStorage).</footer>
+<script src="js/main.js"></script></body></html>
